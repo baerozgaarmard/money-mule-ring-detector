@@ -1,0 +1,6 @@
+fastapi==0.165.0
+uvicorn[standard]==0.34.0
+networkx==3.7
+python-multipart==0.0.20
+# Optional, only for Neo4j export (NEO4J_URI set): neo4j
+# Optional, only for the GNN extension point (see gnn/README.md): torch (CPU) + torch-geometric
