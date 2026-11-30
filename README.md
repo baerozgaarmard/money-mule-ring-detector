@@ -25,7 +25,7 @@
 
 ### 🚀 Live demo
 
-**[money-mule-ring-detector-frontend.vercel.app](https://money-mule-ring-detector-frontend.vercel.app)** — the UI, hosted on Vercel. Ring detection runs in the FastAPI backend, so the hosted UI loads but needs the backend running locally — clone the repo and follow **Run it** below.
+**[money-mule-ring-detector-frontend.vercel.app](https://money-mule-ring-detector-frontend.vercel.app)** — the UI, hosted on Vercel. Ring detection runs in the FastAPI backend, so the hosted UI loads but needs the backend running locally — clone the repo and follow **Run it** below. Want the whole app live, not just the UI? The core detection is plain FastAPI + NetworkX, so it deploys as a web service on Railway or Render with the commands in **Run it** — the experimental GNN needs torch, so it makes the deploy much heavier, and Vercel's serverless functions can't run it either way.
 
 ### 📸 Screenshots
 
