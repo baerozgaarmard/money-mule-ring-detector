@@ -23,6 +23,16 @@
 
 </div>
 
+### 🚀 Live demo
+
+**[money-mule-ring-detector-frontend.vercel.app](https://money-mule-ring-detector-frontend.vercel.app)** — the UI, hosted on Vercel. Ring detection runs in the FastAPI backend, so the hosted UI loads but needs the backend running locally — clone the repo and follow **Run it** below.
+
+### 📸 Screenshots
+
+![Flagged rings — 2 rings, both score 45/100](docs/screenshots/rings.png)
+
+![Ring #1 network graph — funnel/collector view](docs/screenshots/graph.png)
+
 ---
 
 ### 👋 About
